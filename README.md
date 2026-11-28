@@ -23,9 +23,8 @@ attached to it, so I wrote one.
 </p>
 
 ## Selected work
-
-- **[DNMB](https://github.com/JAEYOONSUNG/DNMB)** — One GenBank in, a domestication-ready picture out: functional annotation in a readable table, codon usage, and ribosome-binding-site preference and spacing.
 - **[DNMBsuite](https://github.com/JAEYOONSUNG/DNMBsuite)** — The same pipeline as a Docker image. You supply GenBank files; it fetches and caches the module databases itself.
+- **[DNMB](https://github.com/JAEYOONSUNG/DNMB)** — One GenBank in, a domestication-ready picture out: functional annotation in a readable table, codon usage, and ribosome-binding-site preference and spacing.
 - **[DNMBcluster](https://github.com/JAEYOONSUNG/DNMBcluster)** — Pan-genome clustering with the comparative figures already drawn.
 - **[BPGAconverter](https://github.com/JAEYOONSUNG/BPGAconverter)** — Turns BPGA pan-genome output into tables you can actually analyse.
 - **[MethREfinder](https://github.com/JAEYOONSUNG/MethREfinder)** — Methylation-sensitive restriction sites checked against REBASE — the barrier that quietly kills transformation.
