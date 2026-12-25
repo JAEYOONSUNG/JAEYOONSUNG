@@ -1,7 +1,7 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark.svg">
   <img src="./assets/header-light.svg" width="100%"
-       alt="Jae-Yoon Sung — Ph.D., Research Professor, Dept. of Biotechnology, Yonsei University. Computational tools for domesticating non-model bacteria.">
+       alt="Jae-Yoon Sung — Ph.D., Postdoctoral Researcher, DTU BRIGHT, Technical University of Denmark. Computational tools for domesticating non-model bacteria.">
 </picture>
 
 Most of biotechnology runs on a handful of domesticated organisms. I work on the
@@ -10,7 +10,7 @@ arrive with annotation nobody has checked, no genetic parts, and no pipeline bui
 for them. Nearly everything below began as a step in that problem with no tool
 attached to it, so I wrote one.
 
-**Research Professor** · Dept. of Biotechnology, Yonsei University · Seoul, Korea<br>
+**Postdoctoral Researcher** · DTU BRIGHT, Technical University of Denmark · Kongens Lyngby, Denmark<br>
 **Working on** — synthetic and systems biology of non-model thermophiles, genome editors beyond Cas9, protein engineering through orthogonal replication<br>
 **Mostly with** — *Geobacillus*, *Fervidobacterium*, and their thermophilic neighbours
 

@@ -161,7 +161,7 @@ def build(theme_name):
     <text x="10" y="98" font-size="46" font-weight="700" letter-spacing="-1.2"
           fill="{t["ink"]}">Jae-Yoon Sung</text>
     <text x="12" y="132" font-size="16.5" font-weight="500" letter-spacing="0.1"
-          fill="{t["muted"]}">Ph.D. · Research Professor, Dept. of Biotechnology, Yonsei University</text>
+          fill="{t["muted"]}">Ph.D. · Postdoctoral Researcher, DTU BRIGHT, Technical University of Denmark</text>
     <rect x="12" y="158" width="40" height="3" rx="1.5" fill="{t["accent"]}"/>
     <text x="12" y="196" font-size="18.5" font-weight="500" letter-spacing="-0.2"
           fill="{t["ink"]}">Computational tools for domesticating non-model bacteria</text>
@@ -172,7 +172,7 @@ def build(theme_name):
     body = "\n    ".join(g)
     return f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}"
      width="{W}" height="{H}" role="img"
-     aria-label="Jae-Yoon Sung — Research Professor, Yonsei University. Computational tools for domesticating non-model bacteria.">
+     aria-label="Jae-Yoon Sung — Postdoctoral Researcher, DTU BRIGHT, Technical University of Denmark. Computational tools for domesticating non-model bacteria.">
   <g>
     {body}
   </g>{text}

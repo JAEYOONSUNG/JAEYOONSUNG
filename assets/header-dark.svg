@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 260"
      width="1200" height="260" role="img"
-     aria-label="Jae-Yoon Sung — Research Professor, Yonsei University. Computational tools for domesticating non-model bacteria.">
+     aria-label="Jae-Yoon Sung — Postdoctoral Researcher, DTU BRIGHT, Technical University of Denmark. Computational tools for domesticating non-model bacteria.">
   <g>
     <circle cx="1140.0" cy="42.0" r="196" fill="none" stroke="#35B6C2" stroke-width="1" opacity="0.10"/>
     <circle cx="1140.0" cy="42.0" r="164" fill="none" stroke="#35B6C2" stroke-width="1" opacity="0.07"/>
@@ -97,7 +97,7 @@
     <text x="10" y="98" font-size="46" font-weight="700" letter-spacing="-1.2"
           fill="#E9EFF4">Jae-Yoon Sung</text>
     <text x="12" y="132" font-size="16.5" font-weight="500" letter-spacing="0.1"
-          fill="#93A1AE">Ph.D. · Research Professor, Dept. of Biotechnology, Yonsei University</text>
+          fill="#93A1AE">Ph.D. · Postdoctoral Researcher, DTU BRIGHT, Technical University of Denmark</text>
     <rect x="12" y="158" width="40" height="3" rx="1.5" fill="#35B6C2"/>
     <text x="12" y="196" font-size="18.5" font-weight="500" letter-spacing="-0.2"
           fill="#E9EFF4">Computational tools for domesticating non-model bacteria</text>
